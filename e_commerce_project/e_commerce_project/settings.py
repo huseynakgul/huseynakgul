@@ -37,7 +37,8 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
-    "orders.apps.OrdersConfig",
+    "marketplace.apps.MarketplaceConfig",
+    "rest_framework",
 ]
 
 MIDDLEWARE = [
