@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "orders.apps.OrdersConfig",
+    "suprizpaket.apps.SuprizpaketConfig",
 ]
 
 MIDDLEWARE = [
